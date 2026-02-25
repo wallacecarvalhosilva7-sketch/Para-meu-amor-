@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Olívia ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #ff5f9e, #ff1e56);
+    min-height: 100vh;
+    overflow: hidden;
+    color: #fff;
+}
+
+.page {
+    display: none;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.page.active {
+    display: flex;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.97);
+    color: #b0003a;
+    padding: 30px;
+    border-radius: 22px;
+    width: 100%;
+    max-width: 390px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+}
+
+h1 {
+    color: #ff1e56;
+    margin-bottom: 18px;
+    font-size: 27px;
+}
+
+p {
+    font-size: 18px;
+    margin-bottom: 18px;
+    line-height: 1.6;
+}
+
+/* Data destacada */
+.data-especial {
+    font-size: 22px;
+    font-weight: bold;
+    color: #ff1e56;
+    background: #ffe0ea;
+    padding: 10px;
+    border-radius: 15px;
+    animation: pulse 1.5s infinite;
+    margin-bottom: 18px;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+button {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 30px;
+    background: #ff1e56;
+    color: white;
+    font-size: 19px;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.04);
+    background: #e6003a;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Corações */
+.heart {
+    position: fixed;
+    bottom: -20px;
+    color: rgba(255,255,255,0.8);
+    font-size: 22px;
+    animation: subir 6s linear infinite;
+}
+
+@keyframes subir {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(-120vh); opacity: 0; }
+}
+
+/* Assinatura */
+.assinatura {
+    margin-top: 25px;
+    font-style: italic;
+    font-size: 17px;
+    color: #8b0030;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Música -->
+<audio id="musica" loop>
+    <source src="https://files.catbox.moe/8n9w0p.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Página 1 -->
+<div class="page active" id="page1">
+    <div class="card">
+        <h1>💖 Olívia 💖</h1>
+
+        <div class="data-especial">
+            📅 09/09
+        </div>
+
+        <p>
+            Desde que você entrou na minha vida, tudo mudou.
+            O mundo ficou mais leve, os dias mais bonitos
+            e o meu coração encontrou o lugar onde pertence ❤️
+        </p>
+        <p>
+            <strong>Dia 09/09 foi o dia que mudou minha vida e tudo melhorou.</strong>
+            Foi nesse dia que percebi que amar você
+            seria a melhor escolha que eu poderia fazer 💕
+        </p>
+        <p>
+            Seu sorriso é meu refúgio,
+            seu abraço é minha paz
+            e você é, sem dúvida,
+            a melhor parte dos meus dias.
+        </p>
+        <button onclick="iniciar()">Continuar 💌</button>
+    </div>
+</div>
+
+<!-- Página 2 -->
+<div class="page" id="page2">
+    <div class="card">
+        <h1>✨ Surpresa ✨</h1>
+        <p>
+            Olívia, eu te amo de um jeito verdadeiro,
+            intenso e sincero.
+            Um amor que cresce,
+            que cuida,
+            que respeita 💖
+        </p>
+        <p>
+            Amo cada detalhe seu,
+            cada sorriso,
+            cada momento ao seu lado.
+            Quando penso no futuro,
+            é com você que eu me imagino 💍❤️
+        </p>
+        <button onclick="irPara(3)">Tenho algo pra te perguntar 💕</button>
+    </div>
+</div>
+
+<!-- Página 3 -->
+<div class="page" id="page3">
+    <div class="card">
+        <h1>💍 Pedido Especial 💍</h1>
+        <p>
+            Olívia, depois de tudo isso,
+            depois de tudo que eu sinto
+            e de tudo que ainda quero viver com você…
+        </p>
+        <p>
+            Você aceita namorar comigo
+            e dividir a vida comigo,
+            de mãos dadas e coração aberto? ❤️
+        </p>
+
+        <div class="buttons">
+            <button onclick="respostaSim()">SIM 💖</button>
+            <button onclick="respostaNao()">NÃO 😳</button>
+        </div>
+    </div>
+</div>
+
+<!-- Página final -->
+<div class="page" id="page4">
+    <div class="card">
+        <h1>💖💍 ELA DISSE SIM 💍💖</h1>
+        <p>
+            Meu coração agora tem dona,
+            e ela se chama Olívia ❤️
+        </p>
+        <p>
+            Prometo te amar,
+            te respeitar,
+            te cuidar
+            e caminhar ao seu lado
+            todos os dias 💕
+        </p>
+        <p>
+            Que nada nunca nos separe.
+            <br><strong>Never Tear Us Apart.</strong> 💖✨
+        </p>
+
+        <div class="assinatura">
+            Com todo meu amor,<br>
+            <strong>— de alguém que te ama de verdade ❤️</strong>
+        </div>
+    </div>
+</div>
+
+<script>
+function iniciar() {
+    document.getElementById("musica").play();
+    irPara(2);
+}
+
+function irPara(pagina) {
+    document.querySelectorAll(".page").forEach(p => p.classList.remove("active"));
+    document.getElementById("page" + pagina).classList.add("active");
+}
+
+function respostaSim() {
+    irPara(4);
+}
+
+function respostaNao() {
+    alert("Tudo bem ❤️ Meu carinho por você continua sendo verdadeiro 💕");
+}
+
+// Corações
+setInterval(() => {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (Math.random() * 18 + 18) + "px";
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 6000);
+}, 350);
+</script>
+
+</body>
+</html>
